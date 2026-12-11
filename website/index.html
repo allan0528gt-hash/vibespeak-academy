@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07070F" />
+  <meta name="description" content="VibeSpeak Academy: aprende inglés real en 12 semanas con flashcards con audio nativo, Vocab Wars, práctica de pronunciación y debates en English Battle." />
+  <meta property="og:title" content="VibeSpeak Academy — English that hits different." />
+  <meta property="og:description" content="Domina inglés práctico en 3 niveles con retos gamificados, audio integrado y debates en inglés." />
+  <meta property="og:type" content="website" />
+  <title>VibeSpeak Academy — English that hits different.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-lime" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-pink" aria-hidden="true"></div>
+
+  <!-- Navegación -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="VibeSpeak Academy Inicio">
+        <span class="brand-mark" aria-hidden="true">⚡</span>
+        <span class="syne brand-name">Vibe<span class="text-lime">Speak</span></span>
+        <span class="brand-tag">ACADEMY</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#programa">Programa</a>
+        <a href="#metodologia">Metodología</a>
+        <a href="#planes">Acceso</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="app.html" class="btn btn-lime btn-sm">Abrir App Web →</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#programa" class="mobile-link">Programa</a>
+      <a href="#metodologia" class="mobile-link">Metodología</a>
+      <a href="#planes" class="mobile-link">Acceso</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+      <a href="#contacto" class="mobile-link">Contacto</a>
+      <a href="app.html" class="btn btn-lime btn-full">🚀 Empezar en la App Web</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            ACADEMIA DE INGLÉS MODERNA · 12 SEMANAS
+          </div>
+          <h1 class="syne hero-title">
+            English that <span class="gradient-text">hits different.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Deja atrás la teoría eterna. Aprende frases reales con audio integrado, entrena tu oído en <strong>Vocab Wars</strong> y defiende tus ideas en <strong>English Battle</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="app.html" class="btn btn-lime btn-lg">
+              <span>Empezar Gratis en la Web</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="#programa" class="btn btn-ghost btn-lg">Explorar el Programa</a>
+          </div>
+
+          <ul class="hero-metrics" aria-label="Resumen del programa">
+            <li><strong class="syne text-lime">3</strong><span>Niveles guiados</span></li>
+            <li><strong class="syne text-cyan">96</strong><span>Frases prácticas</span></li>
+            <li><strong class="syne text-pink">4</strong><span>Modos de práctica</span></li>
+            <li><strong class="syne text-lime">8</strong><span>Logros XP</span></li>
+          </ul>
+        </div>
+
+        <!-- Preview interactiva -->
+        <div class="hero-demo-wrap reveal">
+          <div class="phone-aura" aria-hidden="true"></div>
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-header">
+              <div>
+                <div class="syne phone-brand">Vibe<span class="text-lime">Speak</span> ⚡</div>
+                <div class="phone-sub">Demo interactiva en vivo</div>
+              </div>
+              <div class="phone-badges">
+                <span class="xp-chip" id="demo-xp-chip">⚡ <b id="demo-xp">120</b> XP</span>
+                <span class="streak-chip">🔥 3</span>
+              </div>
+            </div>
+
+            <div class="demo-tabs" role="tablist" aria-label="Modos de prueba">
+              <button class="demo-tab active" data-demo="flashcard" role="tab" aria-selected="true">📚 Flashcard</button>
+              <button class="demo-tab" data-demo="quiz" role="tab" aria-selected="false">⚔️ Quiz</button>
+              <button class="demo-tab" data-demo="battle" role="tab" aria-selected="false">💬 Battle</button>
+            </div>
+
+            <div class="demo-stage" id="demo-stage" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programa de estudios -->
+    <section class="section" id="programa">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="badge badge-cyan">RUTA DE APRENDIZAJE</div>
+          <h2 class="syne section-title">De cero a debatir con soltura en 3 niveles</h2>
+          <p class="section-desc">Explora las 12 semanas del currículo. Haz clic en cualquier frase para escuchar la pronunciación real directamente en tu navegador.</p>
+        </div>
+
+        <div class="level-tabs reveal" id="level-tabs" role="tablist" aria-label="Niveles del programa">
+          <button class="level-tab active" data-level="0" role="tab" aria-selected="true">
+            <span class="tab-emoji">🌱</span>
+            <span>Zero to Hero</span>
+            <small>Principiante</small>
+          </button>
+          <button class="level-tab" data-level="1" role="tab" aria-selected="false">
+            <span class="tab-emoji">🔥</span>
+            <span>Level Up</span>
+            <small>Intermedio</small>
+          </button>
+          <button class="level-tab" data-level="2" role="tab" aria-selected="false">
+            <span class="tab-emoji">⚡</span>
+            <span>Fluent AF</span>
+            <small>Avanzado</small>
+          </button>
+        </div>
+
+        <div id="level-panel" class="level-panel"></div>
+      </div>
+    </section>
+
+    <!-- Metodología Bento -->
+    <section class="section section-alt" id="metodologia">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="badge badge-pink">METODOLOGÍA VIBESPEAK</div>
+          <h2 class="syne section-title">Diseñado para retener, hablar y pensar en inglés</h2>
+          <p class="section-desc">Cada semana combina micro-lecciones visuales, repetición activa y práctica conversacional sin relleno.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-lime">📚</div>
+              <span class="pill-tag tag-lime">Audio Nativo</span>
+            </div>
+            <h3 class="syne">Flashcards con contexto real</h3>
+            <p>Aprende expresiones completas que sí usan los hablantes nativos, acompañadas de ejemplo en oración, tip cultural y audio instantáneo.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-cyan">⚔️</div>
+              <span class="pill-tag tag-cyan">+20 XP / acierto</span>
+            </div>
+            <h3 class="syne">Vocab Wars</h3>
+            <p>Retos rápidos de opción múltiple para fijar el vocabulario de la semana. Alcanza 100% para desbloquear el logro <strong>Perfect Score</strong>.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-cyan">🎤</div>
+              <span class="pill-tag tag-cyan">Voz + Autoevaluación</span>
+            </div>
+            <h3 class="syne">Entrenamiento de pronunciación</h3>
+            <p>Escucha el modelo en inglés estadounidense, repítelo en voz alta y valida tu avance con reconocimiento de voz o autoevaluación guiada.</p>
+          </article>
+
+          <article class="bento-card bento-battle reveal">
+            <div class="bento-top">
+              <div class="feature-icon icon-pink">🔥</div>
+              <span class="pill-tag tag-pink">4 Turnos de Debate</span>
+            </div>
+            <h3 class="syne">English Battle</h3>
+            <p>Elige un tema actual, toma postura <strong>A favor</strong> o <strong>En contra</strong> y construye argumentos sólidos en inglés frente a contraargumentos dinámicos.</p>
+            <div class="battle-topics-preview">
+              <span>"Working from home is better than an office"</span>
+              <span>"Everyone should learn a second language"</span>
+              <span>"Social media does more harm than good"</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Logros / Gamificación -->
+        <div class="gamification-strip reveal">
+          <div class="gami-info">
+            <div class="badge badge-lime">GAMIFICACIÓN</div>
+            <h3 class="syne">Progreso visible cada día</h3>
+            <p>Sube de nivel cada 500 XP, cuida tu racha diaria 🔥 y desbloquea los 8 logros oficiales de la academia.</p>
+          </div>
+          <div class="ach-pills" aria-label="Ejemplos de logros">
+            <span class="ach-pill">🎯 First Step</span>
+            <span class="ach-pill">🔥 On Fire</span>
+            <span class="ach-pill">📚 Word Collector</span>
+            <span class="ach-pill">💎 Perfect Score</span>
+            <span class="ach-pill">⚔️ Battle Ready</span>
+            <span class="ach-pill">🌱 Zero to Hero</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planes y Acceso -->
+    <section class="section" id="planes">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="badge badge-lime">ACCESO A LA ACADEMIA</div>
+          <h2 class="syne section-title">Empieza hoy en la web, lleva tu progreso a Android después</h2>
+          <p class="section-desc">Accede sin costo a todo el programa base desde tu navegador o regístrate abajo para recibir el lanzamiento de la app Android y novedades.</p>
+        </div>
+
+        <div class="plans-grid">
+          <article class="plan-card plan-featured reveal">
+            <div class="plan-head">
+              <span class="pill-tag tag-lime">Disponible Hoy</span>
+              <h3 class="syne">VibeSpeak Web App</h3>
+              <div class="plan-price syne">$0 <span>/ acceso libre</span></div>
+            </div>
+            <ul class="plan-list">
+              <li>✅ Acceso a los 3 niveles (12 semanas · 96 frases)</li>
+              <li>✅ Audio en inglés en tarjetas y ejemplos</li>
+              <li>✅ Vocab Wars, Pronunciación y English Battle offline</li>
+              <li>✅ Sistema de XP, rachas y 8 logros en tu navegador</li>
+            </ul>
+            <a href="app.html" class="btn btn-lime btn-full">Entrar a la App Web →</a>
+          </article>
+
+          <article class="plan-card reveal">
+            <div class="plan-head">
+              <span class="pill-tag tag-pink">Próximamente</span>
+              <h3 class="syne">App Android + Battle IA</h3>
+              <div class="plan-price syne">Lista VIP <span>/ acceso anticipado</span></div>
+            </div>
+            <ul class="plan-list">
+              <li>📱 APK nativo optimizado para Android</li>
+              <li>🤖 English Battle con feedback personalizado por IA</li>
+              <li>☁️ Avisos de nuevos niveles y módulos temáticos</li>
+              <li>🎯 Prioridad para estudiantes registrados</li>
+            </ul>
+            <a href="#contacto" class="btn btn-ghost btn-full">Registrarme abajo ↓</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <div class="badge badge-cyan">PREGUNTAS FRECUENTES</div>
+          <h2 class="syne section-title">Resolvemos tus dudas al instante</h2>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Necesito descargar algo para usar VibeSpeak?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. Puedes empezar hoy mismo desde cualquier navegador móvil o de escritorio entrando a <strong>Abrir App Web</strong>. La versión APK para Android llegará muy pronto.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Para qué nivel de inglés está pensado el programa?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Cubre desde nivel inicial hasta avanzado: <strong>Zero to Hero</strong> para bases esenciales, <strong>Level Up</strong> para fluidez conversacional y slang real, y <strong>Fluent AF</strong> para entrevistas, idioms y presentaciones.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Cómo funciona el English Battle?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Seleccionas uno de los 8 temas de debate, eliges postura a favor o en contra y practicas 4 turnos de argumentación en inglés para ganar fluidez bajo presión.</p>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>¿Dónde se guarda mi cuenta y mi XP?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Tu perfil, XP, rachas y logros se almacenan directamente en tu dispositivo (`localStorage`) para ofrecer acceso inmediato y funcionamiento incluso sin conexión tras cargar la app.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto / Formspree -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-content">
+            <div class="badge badge-pink">ÚNETE A VIBESPEAK</div>
+            <h2 class="syne">Solicita acceso anticipado o escríbenos ⚡</h2>
+            <p>Déjanos tus datos y tu nivel actual para avisarte cuando lancemos el APK oficial de Android, nuevas lecciones y acceso al Battle con IA.</p>
+            <div class="cta-highlights">
+              <div>🔒 Sin spam. Solo novedades reales de VibeSpeak.</div>
+              <div>⚡ Mientras tanto, ya puedes practicar gratis en la web.</div>
+            </div>
+            <div class="cta-buttons">
+              <a href="app.html" class="btn btn-lime btn-lg">Probar App Web Ahora →</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" action="https://formspree.io/f/mkjbjgpe" method="POST" novalidate>
+            <div class="form-header">
+              <h3 class="syne">Registro / Contacto</h3>
+              <span class="form-badge" id="form-mode-badge">Formspree Ready</span>
+            </div>
+
+            <!-- Campo honeypot anti-spam recomendado por Formspree -->
+            <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <input type="hidden" name="_subject" value="Nuevo registro en VibeSpeak Academy" />
+
+            <div class="field-group">
+              <label for="cf-name">Nombre completo</label>
+              <input id="cf-name" name="name" type="text" placeholder="Ej. Sofía Méndez" required />
+            </div>
+
+            <div class="field-group">
+              <label for="cf-email">Correo electrónico</label>
+              <input id="cf-email" name="email" type="email" placeholder="tu@correo.com" required />
+            </div>
+
+            <div class="field-group">
+              <label for="cf-level">¿Cuál es tu nivel actual?</label>
+              <select id="cf-level" name="level">
+                <option value="Principiante (Zero to Hero)">🌱 Principiante (Zero to Hero)</option>
+                <option value="Intermedio (Level Up)">🔥 Intermedio (Level Up)</option>
+                <option value="Avanzado (Fluent AF)">⚡ Avanzado (Fluent AF)</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="cf-goal">Tu meta con el inglés (opcional)</label>
+              <textarea id="cf-goal" name="message" rows="2" placeholder="Ej. Conseguir trabajo remoto, viajar o hablar con más confianza..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-cyan btn-full" id="cf-submit">Enviar registro →</button>
+            <div id="cf-feedback" class="cf-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">⚡</span>
+          <span class="syne brand-name">Vibe<span class="text-lime">Speak</span></span>
+          <span class="brand-tag">ACADEMY</span>
+        </div>
+        <p class="footer-note">English that hits different. Aprende inglés real a tu ritmo.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#programa">Programa</a>
+        <a href="#metodologia">Metodología</a>
+        <a href="#planes">Acceso</a>
+        <a href="#faq">FAQ</a>
+        <a href="app.html">App Web</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
