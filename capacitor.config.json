@@ -1,0 +1,6 @@
+{
+  "appId": "com.vibespeak.academy",
+  "appName": "VibeSpeak",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
